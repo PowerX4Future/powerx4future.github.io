@@ -262,3 +262,20 @@ figcaption a,.credits a,.note a{text-decoration:underline;text-underline-offset:
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media print{header,footer,.invite,.actions,#pubFilters,#next,.copy,.pactions{display:none}.paper,.course,.logrow{break-inside:avoid}.intro .wrap,.hero>.wrap{padding-block:20px;min-height:0}.hero-inner{width:100%}.hero,.intro,.intro p,.hero p,.hero .eyebrow{color:var(--navy);background:white}}
+
+/* Keep the magnifier independent of its search field. */
+svg.icon.search{display:block;padding:0;border:0;min-height:0;width:19px;height:19px;color:var(--muted);background:none;border-radius:0}
+.hero p{text-wrap:balance}
+@media(max-width:590px){
+  .hero{background-image:linear-gradient(180deg,transparent 25vw,#02122655 38vw,#021226 63vw),url(converter.jpg)}
+  .search input::placeholder{font-size:14px}
+  #pubFilters{gap:14px 9px}
+  #kinds{gap:6px}
+  #kinds button{padding:6px 10px;font-size:13px}
+}
+@media(max-width:360px){
+  .actions{display:grid;grid-template-columns:1fr}
+  .actions .btn{width:100%}
+  .search input::placeholder{font-size:12px}
+  #year{font-size:14px;padding:0 6px}
+}
